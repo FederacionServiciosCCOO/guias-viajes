@@ -1,0 +1,53 @@
+name: Publicar las guías de viajes
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: guias-pages
+  cancel-in-progress: false
+
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Preparar las dos guías y verificar los originales
+        shell: bash
+        run: |
+          set -Eeuo pipefail
+          mkdir -p sitio/{solicitantes,finanzas}
+          cp index.html sitio/
+          for d in solicitantes finanzas; do
+            cp "$d.html" "sitio/$d/index.html"
+            cp "$d-texto.html" "sitio/$d/texto.html"
+            cp "$d.jpg" "sitio/$d/portada.jpg"
+          done
+          cp solicitantes.srt sitio/solicitantes/01-Guia-de-solicitantes.es.srt
+          cp finanzas.srt sitio/finanzas/02-Administracion-y-Finanzas.es.srt
+          cat solicitantes.mp4.{01..06} > sitio/solicitantes/01-Guia-de-solicitantes.mp4
+          cat finanzas.mp4.{01..11} > sitio/finanzas/02-Administracion-y-Finanzas.mp4
+          echo "59bff268870309b2e7ca5080629c7a7cc507aa6a126512afa0626b9748a0eb6f  sitio/solicitantes/01-Guia-de-solicitantes.mp4" | sha256sum -c -
+          echo "61cc7f8b38657fee667a365f58d5dead1b6dbcb1f1896ab265254ed0b49d9c35  sitio/finanzas/02-Administracion-y-Finanzas.mp4" | sha256sum -c -
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: sitio
+  publicar:
+    needs: preparar
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - name: Publicar en GitHub Pages
+        id: deploy
+        uses: actions/deploy-pages@v4
