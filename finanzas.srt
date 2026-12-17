@@ -1,0 +1,3373 @@
+1
+00:00:00,470 --> 00:00:02,970
+Vamos a seguir un viaje de Lucía desde que
+
+2
+00:00:02,995 --> 00:00:05,977
+llega la solicitud hasta
+que cuadran las facturas.
+
+3
+00:00:06,130 --> 00:00:11,017
+Verás qué debes decidir, cuándo llega
+un correo y cómo comprobar el resultado.
+
+4
+00:00:11,170 --> 00:00:14,137
+Si es tu primer día,
+empieza por el expediente.
+
+5
+00:00:15,303 --> 00:00:18,010
+Lucía te llama para cambiar
+la hora de vuelta.
+
+6
+00:00:18,163 --> 00:00:19,690
+¿Dónde buscarías el viaje?
+
+7
+00:00:20,163 --> 00:00:23,130
+Empieza por su código,
+que comienza por VIA.
+
+8
+00:00:23,283 --> 00:00:28,170
+Es el número de expediente que une la
+solicitud, las decisiones y las facturas.
+
+9
+00:00:28,563 --> 00:00:31,170
+Lucía puede haber hecho
+varias solicitudes.
+
+10
+00:00:31,283 --> 00:00:35,850
+Comprueba también quién viaja, las
+fechas y el destino antes de actuar.
+
+11
+00:00:36,932 --> 00:00:40,439
+Para decidir sobre un viaje,
+abre el panel de autorización.
+
+12
+00:00:40,992 --> 00:00:44,263
+Para vincular una factura
+con sus viajes y contrastarla
+
+13
+00:00:44,288 --> 00:00:47,319
+con el resumen de la agencia,
+entra en Facturación.
+
+14
+00:00:47,792 --> 00:00:51,274
+Para saber cuánto se ha gastado
+por territorio o cuánto se
+
+15
+00:00:51,299 --> 00:00:54,599
+ha perdido en anulaciones,
+utiliza el panel financiero.
+
+16
+00:00:55,682 --> 00:00:57,421
+Entra con tu propio correo corporativo.
+
+17
+00:00:57,422 --> 00:01:00,541
+Comprueba la dirección
+antes de pulsar Entrar.
+
+18
+00:01:00,542 --> 00:01:05,381
+Esta guía se ha preparado con datos
+ficticios en una copia aislada.
+
+19
+00:01:05,382 --> 00:01:08,541
+En la aplicación de pruebas
+el correo está activo.
+
+20
+00:01:08,542 --> 00:01:10,869
+Evita ensayar con expedientes reales.
+
+21
+00:01:11,932 --> 00:01:14,079
+Pulsa el botón de tres líneas.
+
+22
+00:01:14,232 --> 00:01:17,079
+Despliega Administración y Finanzas.
+
+23
+00:01:17,192 --> 00:01:19,399
+Elige Panel de autorización.
+
+24
+00:01:19,512 --> 00:01:22,423
+Puedes volver a este mismo
+menú en cualquier momento
+
+25
+00:01:22,448 --> 00:01:25,359
+para consultar el gasto
+o trabajar con las facturas.
+
+26
+00:01:26,432 --> 00:01:29,059
+Revisa qué cuenta aparece en la ventana.
+
+27
+00:01:29,212 --> 00:01:35,619
+En esta versión de pruebas, introduce
+tu propio DNI o NIE y pulsa Entrar.
+
+28
+00:01:35,772 --> 00:01:39,451
+Si la cuenta es incorrecta,
+cancela y sal de la sesión.
+
+29
+00:01:39,452 --> 00:01:42,819
+Si no tienes acceso, solicita
+que revisen tus permisos.
+
+30
+00:01:43,970 --> 00:01:47,477
+Enviado a agencia significa
+que se ha hecho el encargo.
+
+31
+00:01:47,870 --> 00:01:52,197
+OK agencia significa que tienes
+una respuesta que revisar.
+
+32
+00:01:52,230 --> 00:01:55,678
+Solo cuando Finanzas
+autoriza definitivamente,
+
+33
+00:01:55,703 --> 00:01:57,717
+el viaje pasa a Autorizada.
+
+34
+00:01:57,790 --> 00:01:59,637
+Son tres momentos distintos.
+
+35
+00:02:00,803 --> 00:02:02,710
+Abre el panel de autorización.
+
+36
+00:02:02,863 --> 00:02:06,950
+Revisa primero si hay incidencias
+que afecten a una salida próxima.
+
+37
+00:02:07,183 --> 00:02:08,670
+Busca el expediente.
+
+38
+00:02:08,863 --> 00:02:11,953
+Lee el estado y la última
+actuación para saber si te
+
+39
+00:02:11,978 --> 00:02:14,230
+toca decidir a ti o esperas respuesta.
+
+40
+00:02:14,703 --> 00:02:16,604
+Antes de pasar al siguiente viaje,
+
+41
+00:02:16,629 --> 00:02:20,230
+comprueba qué quedó guardado y si
+salió el correo que esperabas.
+
+42
+00:02:21,387 --> 00:02:24,734
+Estos contadores te ayudan
+a elegir por dónde empezar.
+
+43
+00:02:24,887 --> 00:02:28,174
+Hay cuatro solicitudes
+pendientes de autorización.
+
+44
+00:02:28,207 --> 00:02:31,166
+Aquí la bandeja
+de intervenciones está vacía.
+
+45
+00:02:31,167 --> 00:02:34,347
+Cuando haya incidencias,
+recuerda que el mismo viaje
+
+46
+00:02:34,372 --> 00:02:37,614
+puede aparecer en su estado
+y también en esa bandeja.
+
+47
+00:02:38,682 --> 00:02:41,295
+Para revisar las peticiones de Andalucía,
+
+48
+00:02:41,320 --> 00:02:45,349
+escribe el territorio en Buscar
+y elige Pendiente autorización.
+
+49
+00:02:45,542 --> 00:02:48,589
+También puedes buscar por
+nombre o código de expediente.
+
+50
+00:02:49,062 --> 00:02:51,429
+El panel se actualiza
+cada quince segundos,
+
+51
+00:02:51,454 --> 00:02:53,709
+con pausas mientras trabajas en la ficha.
+
+52
+00:02:54,182 --> 00:02:58,029
+Pulsa Actualizar si necesitas
+comprobar un cambio reciente.
+
+53
+00:02:59,098 --> 00:03:02,485
+Fíjate en el número de solicitudes
+que queda junto al listado.
+
+54
+00:03:02,598 --> 00:03:05,085
+Las columnas cambian según el estado.
+
+55
+00:03:05,118 --> 00:03:07,331
+Aquí puedes comparar la primera salida
+
+56
+00:03:07,356 --> 00:03:09,805
+con la fecha de creación y leer el motivo.
+
+57
+00:03:09,958 --> 00:03:13,049
+El territorio de imputación
+procede de la organización
+
+58
+00:03:13,074 --> 00:03:15,645
+del expediente, aunque
+el destino sea Madrid.
+
+59
+00:03:16,723 --> 00:03:19,350
+Borra la búsqueda y vuelve a Todos.
+
+60
+00:03:19,583 --> 00:03:22,470
+En azul aparece el Consejo
+Estatal de Madrid.
+
+61
+00:03:22,863 --> 00:03:26,790
+Un territorio puede presentar
+una convocatoria completa desde Excel.
+
+62
+00:03:27,023 --> 00:03:28,499
+Si la prepara Finanzas,
+
+63
+00:03:28,524 --> 00:03:32,350
+también se crea desde Nueva
+solicitud, en Viaje por evento.
+
+64
+00:03:32,463 --> 00:03:36,630
+Comprueba el identificador para distinguir
+convocatorias con el mismo nombre.
+
+65
+00:03:37,723 --> 00:03:40,630
+Pulsa la flecha para
+desplegar a los viajeros.
+
+66
+00:03:40,823 --> 00:03:44,136
+Ana ya tiene autorización,
+Pablo está pendiente,
+
+67
+00:03:44,161 --> 00:03:48,030
+Elena espera a la agencia
+y Diego debe corregir un dato.
+
+68
+00:03:48,343 --> 00:03:50,990
+Cada decisión afecta a un expediente.
+
+69
+00:03:51,143 --> 00:03:55,550
+Si has aplicado filtros, comprueba
+cuántas personas del grupo estás viendo.
+
+70
+00:03:56,640 --> 00:04:00,107
+El listado general carga
+hasta quinientos expedientes.
+
+71
+00:04:00,220 --> 00:04:01,457
+Si faltan personas,
+
+72
+00:04:01,482 --> 00:04:05,707
+pulsa Ver grupo completo o elige
+la convocatoria en el selector.
+
+73
+00:04:05,820 --> 00:04:07,707
+Se limpian los demás filtros.
+
+74
+00:04:07,820 --> 00:04:12,147
+Comprueba el total y actualiza si aparece
+una advertencia de lista incompleta.
+
+75
+00:04:12,540 --> 00:04:14,387
+Aquí vemos los cuatro viajes.
+
+76
+00:04:14,540 --> 00:04:16,147
+Seleccionemos el de Pablo.
+
+77
+00:04:17,223 --> 00:04:19,690
+La ficha se abre debajo del listado.
+
+78
+00:04:19,843 --> 00:04:23,250
+Lucía presentó el grupo
+y figura como solicitante.
+
+79
+00:04:23,443 --> 00:04:25,450
+En este expediente viaja Pablo.
+
+80
+00:04:25,683 --> 00:04:28,530
+Comprueba el documento
+y el correo de cada uno.
+
+81
+00:04:28,643 --> 00:04:31,210
+Si pides una corrección,
+la recibirá Lucía.
+
+82
+00:04:31,683 --> 00:04:35,130
+La documentación individual
+validada le corresponde a Pablo.
+
+83
+00:04:36,303 --> 00:04:38,362
+Elige Todas las solicitudes.
+
+84
+00:04:38,363 --> 00:04:40,930
+Aquí tenemos un viaje múltiple.
+
+85
+00:04:41,083 --> 00:04:45,322
+Rosa y David comparten trayectos
+y hotel bajo un único código.
+
+86
+00:04:45,323 --> 00:04:48,922
+Al decidir sobre ese
+expediente, decides para ambos.
+
+87
+00:04:48,923 --> 00:04:51,617
+En una convocatoria por evento, en cambio,
+
+88
+00:04:51,642 --> 00:04:54,530
+revisas y resuelves cada
+código por separado.
+
+89
+00:04:55,598 --> 00:04:58,403
+Para preparar una relación
+de los cuatro asistentes,
+
+90
+00:04:58,428 --> 00:05:02,485
+selecciona de nuevo el Consejo Estatal
+y comprueba el número de resultados.
+
+91
+00:05:02,498 --> 00:05:05,497
+Exportar Excel utiliza
+el listado filtrado,
+
+92
+00:05:05,522 --> 00:05:09,505
+aunque una convocatoria esté
+plegada en la vista general.
+
+93
+00:05:09,538 --> 00:05:13,665
+Guarda la hoja con acceso restringido
+porque contiene datos personales.
+
+94
+00:05:14,723 --> 00:05:16,950
+Volvamos a Todas las solicitudes.
+
+95
+00:05:17,103 --> 00:05:21,110
+Abrimos un viaje individual de Lucía
+para una jornada de formación.
+
+96
+00:05:21,263 --> 00:05:25,262
+Sale de Sevilla el dieciocho
+de marzo y vuelve el diecinueve.
+
+97
+00:05:25,263 --> 00:05:28,742
+Revisa horarios, enlaces
+y medios de transporte.
+
+98
+00:05:28,743 --> 00:05:32,950
+Un tramo por medios propios completa
+el itinerario sin pedir una reserva.
+
+99
+00:05:34,015 --> 00:05:36,773
+Más abajo, revisa las
+tarjetas de descuento,
+
+100
+00:05:36,798 --> 00:05:39,682
+el hotel y el vehículo
+de alquiler, si lo hay.
+
+101
+00:05:39,835 --> 00:05:42,354
+Lucía necesita una noche en Madrid.
+
+102
+00:05:42,355 --> 00:05:46,082
+En Observaciones indica que
+termina a las cinco de la tarde.
+
+103
+00:05:46,115 --> 00:05:49,202
+Comprueba también si ya
+consta un envío a la agencia.
+
+104
+00:05:50,265 --> 00:05:54,572
+Al pie de la ficha tienes las decisiones
+disponibles para el estado actual.
+
+105
+00:05:54,725 --> 00:05:57,212
+La persona revisora se toma de la sesión.
+
+106
+00:05:57,765 --> 00:05:59,338
+Para enviar a la agencia
+
+107
+00:05:59,363 --> 00:06:03,132
+o autorizar definitivamente
+necesitas un centro de coste.
+
+108
+00:06:03,285 --> 00:06:07,052
+Añade el proyecto y la validación
+adicional cuando corresponda.
+
+109
+00:06:08,220 --> 00:06:11,207
+La hora de vuelta no
+coincide con la convocatoria.
+
+110
+00:06:11,320 --> 00:06:13,167
+¿Enviarías el encargo a la agencia?
+
+111
+00:06:15,680 --> 00:06:17,207
+Pide una subsanación.
+
+112
+00:06:17,360 --> 00:06:20,327
+Lucía debe aclarar
+la hora antes de reservar.
+
+113
+00:06:20,480 --> 00:06:24,567
+Si el viaje se descarta, explica
+el motivo y rechaza la solicitud.
+
+114
+00:06:24,800 --> 00:06:28,047
+Si todo está correcto, envía
+el encargo a la agencia.
+
+115
+00:06:28,240 --> 00:06:30,327
+Veamos cada caso por separado.
+
+116
+00:06:31,390 --> 00:06:34,017
+La solicitud indica las siete de la tarde.
+
+117
+00:06:34,330 --> 00:06:37,009
+La convocatoria indica las seis y media.
+
+118
+00:06:37,010 --> 00:06:40,889
+Escribe ambas horas y pide
+confirmar la vuelta del diecinueve.
+
+119
+00:06:40,890 --> 00:06:43,017
+Pulsa Pedir subsanación.
+
+120
+00:06:43,210 --> 00:06:48,089
+Este motivo es obligatorio y se comunica
+por correo solo a la solicitante.
+
+121
+00:06:48,090 --> 00:06:50,977
+Evita copiar conversaciones
+privadas con la agencia.
+
+122
+00:06:52,057 --> 00:06:54,444
+La indicación queda
+visible en la cabecera.
+
+123
+00:06:54,757 --> 00:06:59,884
+Lucía puede entrar en Mis solicitudes,
+corregir y reenviar el mismo expediente.
+
+124
+00:07:00,197 --> 00:07:02,900
+Si confirma el horario
+por teléfono o correo,
+
+125
+00:07:02,925 --> 00:07:05,324
+Finanzas puede registrarlo directamente.
+
+126
+00:07:05,557 --> 00:07:09,324
+Para hacerlo, abre Modificar
+solicitud en esta ficha.
+
+127
+00:07:10,390 --> 00:07:12,627
+Aunque vuelvas al formulario de viaje,
+
+128
+00:07:12,652 --> 00:07:16,369
+estás editando el expediente
+seleccionado desde Administración.
+
+129
+00:07:16,370 --> 00:07:20,409
+Comprueba el código y la corrección
+solicitada en la franja superior.
+
+130
+00:07:20,410 --> 00:07:22,681
+Si abriste otro expediente por error,
+
+131
+00:07:22,706 --> 00:07:26,777
+pulsa Cancelar edición para regresar
+al panel sin guardar cambios.
+
+132
+00:07:27,848 --> 00:07:30,995
+Lucía ha confirmado las
+seis y media de la tarde.
+
+133
+00:07:31,188 --> 00:07:35,755
+En Vuelta, comprueba la fecha
+y el sentido, de Madrid a Sevilla.
+
+134
+00:07:35,828 --> 00:07:38,467
+Actualiza la hora y revisa los enlaces.
+
+135
+00:07:38,468 --> 00:07:41,237
+Si ya hay billetes emitidos,
+utiliza el circuito
+
+136
+00:07:41,262 --> 00:07:44,555
+de cambios para gestionar
+una modificación de la reserva.
+
+137
+00:07:45,640 --> 00:07:49,227
+Al final, comprueba los datos
+y marca la confirmación.
+
+138
+00:07:49,260 --> 00:07:50,659
+Hay dos opciones.
+
+139
+00:07:50,660 --> 00:07:54,899
+Si todavía esperas otra aclaración,
+elige Guardar sin cerrar.
+
+140
+00:07:54,900 --> 00:07:58,499
+Se conserva la modificación
+y la petición sigue pendiente.
+
+141
+00:07:58,500 --> 00:08:00,380
+En los demás estados, el guardado
+
+142
+00:08:00,405 --> 00:08:03,787
+ordinario de Finanzas también
+mantiene el estado del viaje.
+
+143
+00:08:04,848 --> 00:08:07,355
+En nuestro caso ya está todo aclarado.
+
+144
+00:08:07,468 --> 00:08:09,995
+Pulsa Guardar y dar por subsanada.
+
+145
+00:08:10,108 --> 00:08:12,928
+El expediente vuelve
+a Pendiente autorización,
+
+146
+00:08:12,953 --> 00:08:15,155
+sin correos ni encargo a la agencia.
+
+147
+00:08:15,308 --> 00:08:18,056
+Si se avisa de que alguien
+ha modificado la ficha,
+
+148
+00:08:18,081 --> 00:08:20,995
+consulta la versión actual
+antes de volver a guardar.
+
+149
+00:08:22,057 --> 00:08:23,426
+De vuelta en el panel,
+
+150
+00:08:23,451 --> 00:08:27,164
+comprueba el estado y despliega
+Historial de subsanaciones.
+
+151
+00:08:27,557 --> 00:08:30,604
+Verás el motivo original
+y la fecha de la corrección.
+
+152
+00:08:30,757 --> 00:08:33,804
+Revisa también que el nuevo
+horario conste en el viaje.
+
+153
+00:08:34,277 --> 00:08:38,364
+Ahora Finanzas puede decidir cómo
+continuar con este expediente.
+
+154
+00:08:39,432 --> 00:08:40,939
+Veamos un caso distinto.
+
+155
+00:08:41,172 --> 00:08:46,219
+Mario iba a viajar por una reunión que
+finalmente será por videoconferencia.
+
+156
+00:08:46,372 --> 00:08:49,219
+Escribe la razón y pulsa Rechazar.
+
+157
+00:08:49,412 --> 00:08:53,171
+El aviso se dirige a quien lo
+solicitó y a quienes viajaban.
+
+158
+00:08:53,172 --> 00:08:56,779
+Solo la persona solicitante
+recibe el motivo del rechazo.
+
+159
+00:08:57,848 --> 00:09:00,755
+En la ficha de Mario queda
+registrado el rechazo.
+
+160
+00:09:00,868 --> 00:09:02,435
+No hace falta eliminarla.
+
+161
+00:09:02,548 --> 00:09:06,555
+Eliminar pide confirmación y conserva
+el historial para auditoría.
+
+162
+00:09:06,788 --> 00:09:10,595
+Con cambios o anulaciones
+registrados, esta opción se bloquea.
+
+163
+00:09:10,708 --> 00:09:12,996
+Para cancelar un servicio contratado hay
+
+164
+00:09:13,021 --> 00:09:16,235
+que gestionarlo con la agencia
+y registrar la anulación.
+
+165
+00:09:17,307 --> 00:09:19,534
+Volvemos al viaje corregido de Lucía.
+
+166
+00:09:19,847 --> 00:09:23,474
+Una vez revisados los
+servicios y el centro de coste,
+
+167
+00:09:23,499 --> 00:09:26,574
+pulsa Enviar a agencia
+y espera el resultado.
+
+168
+00:09:26,727 --> 00:09:28,574
+La agencia recibe el encargo.
+
+169
+00:09:28,887 --> 00:09:32,166
+Solicitante y viajeros
+reciben un aviso de envío.
+
+170
+00:09:32,167 --> 00:09:35,454
+La autorización definitiva
+llegará en una fase posterior.
+
+171
+00:09:36,515 --> 00:09:40,662
+Filtra por Enviado a agencia
+y localiza el expediente de Lucía.
+
+172
+00:09:40,815 --> 00:09:42,734
+Comprueba la columna de envío.
+
+173
+00:09:42,735 --> 00:09:43,978
+Si falla el encargo,
+
+174
+00:09:44,003 --> 00:09:47,774
+se mantiene el estado anterior
+y se registra una incidencia.
+
+175
+00:09:47,775 --> 00:09:50,182
+Si falla solo el aviso a las personas,
+
+176
+00:09:50,207 --> 00:09:53,062
+revisa esa incidencia
+sin repetir el encargo.
+
+177
+00:09:54,140 --> 00:09:55,967
+Volvemos al expediente de Lucía.
+
+178
+00:09:56,280 --> 00:10:00,887
+El estado Enviado a agencia indica
+que el encargo ya ha salido.
+
+179
+00:10:01,000 --> 00:10:04,007
+Todavía falta la respuesta
+y la autorización final.
+
+180
+00:10:04,120 --> 00:10:08,679
+Comprueba el código del viaje, los
+horarios y la persona antes de actuar.
+
+181
+00:10:08,680 --> 00:10:11,727
+El mismo nombre puede figurar
+en varios expedientes.
+
+182
+00:10:12,887 --> 00:10:16,234
+La agencia ofrece otro tren
+por treinta y cinco euros más.
+
+183
+00:10:16,307 --> 00:10:18,634
+¿Reenvías el correo a Lucía?
+
+184
+00:10:21,402 --> 00:10:23,906
+Trata la diferencia de precio
+en privado con la agencia.
+
+185
+00:10:23,907 --> 00:10:28,834
+No incluyas a la solicitante ni a las
+personas que viajan en la conversación.
+
+186
+00:10:28,947 --> 00:10:32,184
+Si necesitas que Lucía
+confirme la hora, pídeselo por
+
+187
+00:10:32,209 --> 00:10:35,754
+subsanación y escribe solo
+la pregunta que debe contestar.
+
+188
+00:10:36,807 --> 00:10:40,826
+La agencia propone un regreso
+treinta y cinco euros más caro.
+
+189
+00:10:40,827 --> 00:10:46,074
+En la ficha se ven el motivo, el
+remitente, el asunto y el texto recibido.
+
+190
+00:10:46,147 --> 00:10:48,515
+Contrasta la oferta con el encargo y trata
+
+191
+00:10:48,540 --> 00:10:50,786
+la diferencia con la agencia en privado.
+
+192
+00:10:50,787 --> 00:10:53,194
+Nunca reenvíes el hilo a los viajeros.
+
+193
+00:10:54,265 --> 00:10:57,612
+Si solo cambia el precio,
+resuélvelo con la agencia.
+
+194
+00:10:57,765 --> 00:11:02,212
+Pide una subsanación únicamente si
+el solicitante debe corregir algo.
+
+195
+00:11:02,405 --> 00:11:06,292
+Redacta la indicación sin incluir
+las negociaciones internas.
+
+196
+00:11:06,485 --> 00:11:09,102
+Si procede encargar
+de nuevo los servicios,
+
+197
+00:11:09,127 --> 00:11:12,972
+revisa antes la gestión anterior
+para evitar una doble reserva.
+
+198
+00:11:14,057 --> 00:11:16,044
+Veamos cómo pedir la aclaración.
+
+199
+00:11:16,277 --> 00:11:18,724
+Revisa Pendientes de intervención.
+
+200
+00:11:18,837 --> 00:11:20,604
+Aquí figura el cambio de tarifa.
+
+201
+00:11:20,997 --> 00:11:26,204
+Lee el código VIA y pulsa Abrir expediente
+para comprobar de quién es el viaje.
+
+202
+00:11:26,357 --> 00:11:29,342
+Si la incidencia corresponde
+a un cambio de billete,
+
+203
+00:11:29,367 --> 00:11:31,484
+sigue el acceso específico al cambio.
+
+204
+00:11:32,557 --> 00:11:35,101
+Despliega Ver correo recibido y contrasta
+
+205
+00:11:35,126 --> 00:11:37,544
+el mensaje con el original en el buzón.
+
+206
+00:11:37,737 --> 00:11:42,584
+Si hace falta una respuesta más clara,
+pulsa Pedir aclaración a agencia.
+
+207
+00:11:42,777 --> 00:11:46,087
+Al confirmar, sale un correo
+real a la agencia para que
+
+208
+00:11:46,112 --> 00:11:49,664
+precise la respuesta y adjunte
+la documentación definitiva.
+
+209
+00:11:50,723 --> 00:11:55,582
+Si ves Reenviar aclaración, comprueba
+primero si ya han contestado.
+
+210
+00:11:55,583 --> 00:11:58,622
+Mientras esperas, deja
+abierta la revisión.
+
+211
+00:11:58,623 --> 00:12:02,950
+Una vez resuelta, pulsa
+Cerrar manualmente y confirma.
+
+212
+00:12:03,023 --> 00:12:05,262
+Esto cierra la revisión del correo.
+
+213
+00:12:05,263 --> 00:12:09,590
+El viaje conserva su estado y sigue
+necesitando la decisión correspondiente.
+
+214
+00:12:10,682 --> 00:12:13,029
+¿Y si el correo llega sin referencia?
+
+215
+00:12:13,222 --> 00:12:17,229
+Busca en el original el localizador,
+el trayecto y la persona.
+
+216
+00:12:17,382 --> 00:12:22,181
+Si la identificación sigue siendo dudosa,
+pide a la agencia el código exacto.
+
+217
+00:12:22,182 --> 00:12:27,069
+Evita adjudicar billetes basándote
+únicamente en un apellido o en una fecha.
+
+218
+00:12:28,140 --> 00:12:31,207
+Ahora llega una confirmación
+con dos archivos.
+
+219
+00:12:31,320 --> 00:12:35,327
+El estado OK agencia todavía
+requiere nuestra intervención.
+
+220
+00:12:35,480 --> 00:12:38,007
+Aquí aparecen los nombres y tamaños.
+
+221
+00:12:38,120 --> 00:12:42,104
+Abre los originales en Gmail
+y comprueba el nombre del pasajero,
+
+222
+00:12:42,129 --> 00:12:46,927
+el itinerario, las fechas, el horario,
+las condiciones y las noches de hotel.
+
+223
+00:12:48,015 --> 00:12:50,962
+El expediente señala
+una actuación pendiente.
+
+224
+00:12:51,115 --> 00:12:53,595
+Si falta un bono o no se lee el billete,
+
+225
+00:12:53,620 --> 00:12:57,602
+deja abierta la revisión y solicita
+una aclaración a la agencia.
+
+226
+00:12:57,995 --> 00:13:03,162
+Cuando hayas resuelto el correo, pulsa
+Marcar correo revisado y confirma.
+
+227
+00:13:03,355 --> 00:13:06,402
+Ese cierre por sí solo
+no autoriza el viaje.
+
+228
+00:13:07,473 --> 00:13:10,580
+Baja hasta Validación
+documental de Finanzas.
+
+229
+00:13:10,733 --> 00:13:13,936
+Si aparece esta advertencia,
+comprueba si queda algún
+
+230
+00:13:13,961 --> 00:13:16,860
+correo por resolver,
+incluso entre los pausados.
+
+231
+00:13:16,973 --> 00:13:19,660
+Actualiza la ficha y vuelve a comprobarla.
+
+232
+00:13:19,853 --> 00:13:22,043
+Cada fila identifica a la persona,
+
+233
+00:13:22,068 --> 00:13:25,300
+su correo y un servicio
+que necesita justificante.
+
+234
+00:13:26,390 --> 00:13:30,289
+El primer archivo de Lucía
+incluye los dos billetes de tren.
+
+235
+00:13:30,290 --> 00:13:33,657
+Tras verificarlo, selecciónalo
+en la ida y en la vuelta.
+
+236
+00:13:34,130 --> 00:13:38,049
+Un fichero puede justificar varios
+servicios de la misma persona.
+
+237
+00:13:38,050 --> 00:13:42,582
+Si recibes dos billetes separados,
+asigna cada uno a su trayecto.
+
+238
+00:13:42,583 --> 00:13:44,137
+Todavía falta el hotel.
+
+239
+00:13:45,223 --> 00:13:48,977
+Para la estancia en Madrid
+del dieciocho al diecinueve de marzo,
+
+240
+00:13:49,002 --> 00:13:50,690
+selecciona el bono del hotel.
+
+241
+00:13:50,883 --> 00:13:54,730
+Si hay un vehículo de alquiler,
+comprueba también su justificante.
+
+242
+00:13:54,883 --> 00:13:59,290
+Los trayectos en vehículo propio o por
+medios propios no exigen billete.
+
+243
+00:13:59,683 --> 00:14:03,610
+Marca la declaración solo tras
+revisar todos los documentos.
+
+244
+00:14:04,682 --> 00:14:05,781
+Veamos un múltiple.
+
+245
+00:14:05,782 --> 00:14:09,634
+Lucía y Mario comparten tren,
+pero cada uno necesita su
+
+246
+00:14:09,659 --> 00:14:13,229
+propio archivo y una dirección
+individual distinta.
+
+247
+00:14:13,462 --> 00:14:16,261
+Nunca asignes el mismo adjunto a ambos.
+
+248
+00:14:16,262 --> 00:14:18,466
+Si el PDF mezcla datos de los dos,
+
+249
+00:14:18,491 --> 00:14:22,269
+pide a la agencia documentos
+separados antes de continuar.
+
+250
+00:14:23,348 --> 00:14:25,167
+Atención a este aviso.
+
+251
+00:14:25,168 --> 00:14:28,663
+Si la entrega automática está
+inactiva, autorizar ahora
+
+252
+00:14:28,688 --> 00:14:32,047
+dejará los documentos sin
+envío automático posterior.
+
+253
+00:14:32,048 --> 00:14:36,855
+Antes de continuar, comprueba la conexión
+con soporte y actualiza la ficha.
+
+254
+00:14:36,888 --> 00:14:40,455
+Marcar el aviso de autorización
+tampoco adjunta billetes.
+
+255
+00:14:41,595 --> 00:14:44,142
+Has dejado sin marcar
+el aviso de autorización.
+
+256
+00:14:44,455 --> 00:14:46,782
+¿Qué pasará con los billetes de Lucía?
+
+257
+00:14:49,295 --> 00:14:52,891
+Si autorizas con la entrega
+activa y los documentos validados,
+
+258
+00:14:52,916 --> 00:14:54,702
+se prepara el envío individual.
+
+259
+00:14:54,895 --> 00:14:57,702
+La casilla controla
+el aviso de la decisión.
+
+260
+00:14:57,855 --> 00:15:00,454
+Los billetes se tramitan por separado.
+
+261
+00:15:00,455 --> 00:15:03,894
+Tras autorizar, comprueba
+la entrega de cada persona.
+
+262
+00:15:03,895 --> 00:15:06,582
+Si sigue en cola, el envío está pendiente.
+
+263
+00:15:07,640 --> 00:15:11,939
+Con la entrega activa, revisa
+el centro de coste y el responsable.
+
+264
+00:15:11,940 --> 00:15:14,747
+La casilla de aviso empieza desmarcada.
+
+265
+00:15:14,780 --> 00:15:15,937
+Actívala si quieres
+
+266
+00:15:15,962 --> 00:15:19,539
+comunicar la autorización al
+solicitante y a los viajeros.
+
+267
+00:15:19,540 --> 00:15:23,219
+Pulsa Autorizar
+definitivamente una sola vez.
+
+268
+00:15:23,220 --> 00:15:26,827
+Los documentos validados siguen
+su propio circuito individual.
+
+269
+00:15:27,890 --> 00:15:32,677
+Tras la autorización, busca Documentos
+por viajero al final de la ficha.
+
+270
+00:15:32,910 --> 00:15:35,877
+En cola significa que
+la entrega está pendiente.
+
+271
+00:15:36,270 --> 00:15:40,717
+Preparando o Esperando confirmación
+indican que sigue en curso.
+
+272
+00:15:40,910 --> 00:15:44,207
+Actualiza el panel y revisa
+cada dirección antes de dar
+
+273
+00:15:44,232 --> 00:15:45,717
+por terminado el trabajo.
+
+274
+00:15:46,807 --> 00:15:49,914
+Enviada por Gmail confirma
+que el mensaje salió.
+
+275
+00:15:50,067 --> 00:15:52,954
+Si alguien no lo encuentra,
+comprueba el destinatario.
+
+276
+00:15:53,587 --> 00:15:56,921
+Ante una espera prolongada
+o una revisión necesaria,
+
+277
+00:15:56,946 --> 00:16:00,474
+contrasta los enviados en Gmail
+y consulta con soporte.
+
+278
+00:16:00,627 --> 00:16:04,314
+Evita duplicar el envío o compartir
+archivos de otra persona.
+
+279
+00:16:05,390 --> 00:16:06,657
+Pasamos a otro caso.
+
+280
+00:16:07,130 --> 00:16:11,217
+La agencia ya gestionó fuera
+de la aplicación un hotel para Mario.
+
+281
+00:16:11,250 --> 00:16:14,729
+Comprueba primero que
+la reserva no figure registrada.
+
+282
+00:16:14,730 --> 00:16:19,292
+Para darla de alta, Finanzas dispone
+del botón Registrar reserva externa,
+
+283
+00:16:19,317 --> 00:16:22,497
+situado en la cabecera
+del panel de autorizaciones.
+
+284
+00:16:23,557 --> 00:16:27,549
+Indica la referencia de la agencia,
+explica por qué se gestionó
+
+285
+00:16:27,574 --> 00:16:31,184
+externamente y escribe dónde
+se conserva el justificante.
+
+286
+00:16:31,297 --> 00:16:33,344
+Aquí no se suben archivos.
+
+287
+00:16:33,457 --> 00:16:37,464
+Identifica al solicitante por su
+correo corporativo y documento.
+
+288
+00:16:37,617 --> 00:16:42,744
+Completa motivo del viaje, subsector,
+territorio y sección sindical.
+
+289
+00:16:43,807 --> 00:16:47,394
+Lucía ha hecho la gestión,
+pero quien viaja es Mario.
+
+290
+00:16:47,707 --> 00:16:51,568
+Añade sus datos y el alojamiento
+confirmado, con ciudad,
+
+291
+00:16:51,593 --> 00:16:53,234
+hotel, entrada y salida.
+
+292
+00:16:53,547 --> 00:16:55,554
+No hace falta inventar trayectos.
+
+293
+00:16:55,707 --> 00:16:58,794
+Si hay billetes, añade los
+tramos correspondientes.
+
+294
+00:16:58,907 --> 00:17:04,514
+Comprueba los datos, marca la declaración
+y pulsa Registrar en OK agencia.
+
+295
+00:17:05,598 --> 00:17:10,737
+El registro queda en OK agencia, sin
+nuevo encargo ni correo automático.
+
+296
+00:17:10,738 --> 00:17:15,897
+Si detectas un error, pulsa Modificar
+solicitud mientras siga en este estado.
+
+297
+00:17:15,898 --> 00:17:19,697
+Los datos de identificación
+del solicitante permanecen fijos.
+
+298
+00:17:19,698 --> 00:17:23,825
+Si el guardado se interrumpe, busca
+la referencia antes de repetirlo.
+
+299
+00:17:24,890 --> 00:17:28,441
+Antes de autorizar, confirma
+que cada viajero ya tiene su
+
+300
+00:17:28,466 --> 00:17:30,637
+documentación por el canal externo.
+
+301
+00:17:30,790 --> 00:17:33,277
+Si falta algo, resuélvelo primero.
+
+302
+00:17:33,510 --> 00:17:35,344
+Marca la casilla de entrega,
+
+303
+00:17:35,369 --> 00:17:38,789
+completa el centro de coste
+y revisa quién autoriza.
+
+304
+00:17:38,790 --> 00:17:40,680
+Más abajo, decide si procede
+
+305
+00:17:40,705 --> 00:17:44,237
+enviar el aviso opcional
+y autoriza definitivamente.
+
+306
+00:17:45,307 --> 00:17:48,694
+Comprueba el nombre de quien
+confirmó la entrega y la fecha.
+
+307
+00:17:48,807 --> 00:17:51,206
+Los documentos no se reenvían.
+
+308
+00:17:51,207 --> 00:17:55,086
+Con el expediente autorizado
+ya puedes vincular la factura.
+
+309
+00:17:55,087 --> 00:17:58,456
+Si la agencia agrupa varios
+viajes en una misma factura,
+
+310
+00:17:58,481 --> 00:18:02,334
+prepara el reparto en Facturación
+para evitar duplicar el gasto.
+
+311
+00:18:03,390 --> 00:18:04,409
+Volvamos a Lucía.
+
+312
+00:18:04,410 --> 00:18:08,257
+La jornada acaba antes y quiere
+adelantar su tren de vuelta.
+
+313
+00:18:08,570 --> 00:18:11,537
+Busca la sección Cambios y anulaciones.
+
+314
+00:18:11,690 --> 00:18:15,457
+Si ya lo pidió desde Mis
+solicitudes, tramita esa petición.
+
+315
+00:18:15,610 --> 00:18:20,577
+Si te lo ha comunicado por otro medio
+y aún no consta, pulsa Cambiar billete.
+
+316
+00:18:21,640 --> 00:18:25,067
+En un múltiple, elige el grupo
+o la persona afectada.
+
+317
+00:18:25,380 --> 00:18:28,987
+Para Lucía, selecciona
+el regreso de Madrid a Sevilla.
+
+318
+00:18:29,140 --> 00:18:32,643
+Elige Adelantar, comprueba
+la fecha y cambia las seis
+
+319
+00:18:32,668 --> 00:18:34,899
+y media de la tarde por las cinco.
+
+320
+00:18:34,900 --> 00:18:38,187
+Explica el motivo
+y pulsa Registrar cambio.
+
+321
+00:18:39,265 --> 00:18:42,101
+La tarjeta muestra
+el identificador del cambio,
+
+322
+00:18:42,126 --> 00:18:44,292
+el horario anterior y el solicitado.
+
+323
+00:18:44,685 --> 00:18:48,812
+Pendiente de agencia significa
+que aún falta enviar la petición.
+
+324
+00:18:49,005 --> 00:18:53,732
+Contrasta los datos y pulsa Enviar
+a agencia dentro de esta tarjeta.
+
+325
+00:18:53,885 --> 00:18:56,772
+El viaje principal
+mantiene su autorización.
+
+326
+00:18:57,848 --> 00:19:01,035
+El estado pasa a Enviado a agencia.
+
+327
+00:19:01,188 --> 00:19:04,315
+Usa la referencia del cambio
+al seguir la conversación.
+
+328
+00:19:04,468 --> 00:19:09,147
+Aunque ya veas los botones de confirmación
+y rechazo, espera la respuesta.
+
+329
+00:19:09,148 --> 00:19:12,236
+Si falla el envío, revisa
+la incidencia y el correo
+
+330
+00:19:12,261 --> 00:19:14,555
+enviado antes de repetir la operación.
+
+331
+00:19:15,640 --> 00:19:18,979
+Aquí aparece la respuesta
+identificada con el cambio.
+
+332
+00:19:18,980 --> 00:19:21,267
+Si es ambigua, pide aclaración.
+
+333
+00:19:21,460 --> 00:19:25,307
+Revisa el billete en Gmail y cierra
+la revisión cuando proceda.
+
+334
+00:19:25,460 --> 00:19:29,707
+Elige Confirmar cambio o Rechazar
+cambio según el resultado.
+
+335
+00:19:29,860 --> 00:19:34,027
+Cerrar el correo y decidir sobre
+el cambio son actuaciones distintas.
+
+336
+00:19:35,098 --> 00:19:37,965
+La tarjeta confirma el nuevo
+horario de las cinco.
+
+337
+00:19:38,358 --> 00:19:41,605
+El itinerario autorizado
+conserva el dato original.
+
+338
+00:19:41,798 --> 00:19:46,125
+La persona solicitante puede consultar
+el resultado en Mis solicitudes.
+
+339
+00:19:46,518 --> 00:19:50,197
+Esta resolución no genera
+un correo automático de cambio.
+
+340
+00:19:50,198 --> 00:19:54,525
+Asegúrate de que Lucía tenga el billete
+actualizado por un canal individual.
+
+341
+00:19:55,598 --> 00:19:58,305
+Ana ya no necesita su
+habitación en Madrid.
+
+342
+00:19:58,458 --> 00:20:03,425
+En su expediente autorizado, pulsa
+Registrar o actualizar anulación.
+
+343
+00:20:03,738 --> 00:20:05,545
+Este registro es interno.
+
+344
+00:20:05,658 --> 00:20:09,345
+Finanzas debe gestionar la cancelación
+con la agencia por separado.
+
+345
+00:20:09,658 --> 00:20:14,305
+Si existe un cambio pendiente que afecta
+al mismo servicio, resuélvelo primero.
+
+346
+00:20:15,390 --> 00:20:16,782
+Selecciona el hotel de Ana.
+
+347
+00:20:16,783 --> 00:20:20,272
+Puedes delimitar el servicio,
+el grupo o la persona.
+
+348
+00:20:20,273 --> 00:20:24,257
+Como todavía se desconoce
+la devolución, deja En gestión.
+
+349
+00:20:24,277 --> 00:20:27,163
+Anota los ciento veinte euros afectados,
+
+350
+00:20:27,188 --> 00:20:30,657
+los cargos adicionales
+por separado y el motivo.
+
+351
+00:20:30,810 --> 00:20:32,377
+Guarda y confirma.
+
+352
+00:20:32,490 --> 00:20:34,577
+Aún no se computa una pérdida.
+
+353
+00:20:35,640 --> 00:20:37,289
+Cuando la agencia responda,
+
+354
+00:20:37,314 --> 00:20:40,947
+abre de nuevo el mismo servicio
+y el mismo grupo o persona.
+
+355
+00:20:41,060 --> 00:20:42,987
+Selecciona Confirmada.
+
+356
+00:20:43,220 --> 00:20:47,227
+Acuerdan devolver ochenta euros,
+pero todavía no hemos cobrado nada.
+
+357
+00:20:47,540 --> 00:20:51,387
+Escribe ochenta en acordada
+y cero en recibida.
+
+358
+00:20:51,460 --> 00:20:55,227
+Quedan cuarenta euros de pérdida
+y ochenta pendientes de cobro.
+
+359
+00:20:56,307 --> 00:20:59,614
+Al comprobar el abono,
+actualiza el mismo registro.
+
+360
+00:20:59,727 --> 00:21:03,734
+Introduce los ochenta euros
+recibidos y anota la referencia.
+
+361
+00:21:03,887 --> 00:21:05,454
+Guarda y confirma.
+
+362
+00:21:05,567 --> 00:21:10,174
+El pendiente baja a cero y la pérdida
+sigue siendo de cuarenta euros.
+
+363
+00:21:10,367 --> 00:21:14,934
+Si recibes varios abonos, introduce
+el total cobrado hasta ese momento.
+
+364
+00:21:16,015 --> 00:21:18,557
+Si registraste una anulación por error,
+
+365
+00:21:18,582 --> 00:21:22,242
+puedes dejarla Sin efecto,
+explicar el motivo y guardar.
+
+366
+00:21:22,395 --> 00:21:23,762
+Se conserva el historial.
+
+367
+00:21:24,235 --> 00:21:26,962
+No uses esta opción para
+una devolución completa.
+
+368
+00:21:27,195 --> 00:21:30,562
+En ese caso registra el importe
+acordado y el recibido.
+
+369
+00:21:30,875 --> 00:21:34,482
+Como el ejemplo de Ana es
+correcto, pulsamos Volver.
+
+370
+00:21:35,557 --> 00:21:37,814
+Despliega Historial de anulaciones
+
+371
+00:21:37,839 --> 00:21:41,296
+para revisar quién registró
+cada actuación y cuándo.
+
+372
+00:21:41,297 --> 00:21:44,616
+No sumes las distintas
+revisiones del mismo caso.
+
+373
+00:21:44,617 --> 00:21:46,597
+Si la agencia no devuelve nada,
+
+374
+00:21:46,622 --> 00:21:50,016
+registra cero en la devolución
+acordada al confirmar.
+
+375
+00:21:50,017 --> 00:21:53,464
+Después podrás analizar las
+pérdidas en el panel financiero.
+
+376
+00:21:54,637 --> 00:21:57,816
+El hotel de Ana costó ciento veinte euros.
+
+377
+00:21:57,817 --> 00:22:01,896
+La agencia confirma la anulación
+y acuerda devolver ochenta.
+
+378
+00:22:01,897 --> 00:22:04,896
+La pérdida confirmada
+es de cuarenta euros.
+
+379
+00:22:04,897 --> 00:22:08,576
+Hasta que llegue el dinero, quedan
+ochenta pendientes de cobro.
+
+380
+00:22:08,577 --> 00:22:12,296
+Cuando compruebes el ingreso,
+actualiza el importe recibido.
+
+381
+00:22:12,297 --> 00:22:16,864
+El pendiente baja a cero y la pérdida
+sigue siendo de cuarenta euros.
+
+382
+00:22:18,012 --> 00:22:19,111
+Cambiamos de ejemplo.
+
+383
+00:22:19,112 --> 00:22:21,079
+Entra en Facturación.
+
+384
+00:22:21,272 --> 00:22:24,039
+Lucía y Ana viajan al Consejo Estatal.
+
+385
+00:22:24,232 --> 00:22:27,245
+Vamos a comprobar lo que
+reclama la agencia en marzo
+
+386
+00:22:27,270 --> 00:22:30,399
+con los justificantes y los
+códigos de los dos viajes.
+
+387
+00:22:30,552 --> 00:22:34,319
+Prepara el resumen de la agencia,
+las facturas y los abonos.
+
+388
+00:22:35,390 --> 00:22:38,817
+Acota la consulta del uno
+al treinta y uno de marzo.
+
+389
+00:22:38,970 --> 00:22:41,857
+Los movimientos se filtran
+por la fecha de factura.
+
+390
+00:22:42,010 --> 00:22:45,537
+En los expedientes pendientes
+cuenta el inicio del viaje.
+
+391
+00:22:45,690 --> 00:22:48,417
+Los documentos se
+muestran por mes contable.
+
+392
+00:22:48,570 --> 00:22:52,177
+Pulsa Limpiar fechas si no
+encuentras una referencia.
+
+393
+00:22:53,265 --> 00:22:55,372
+Pulsa Subir documentos.
+
+394
+00:22:55,485 --> 00:23:00,932
+Admite PDF, Excel, CSV, texto e imágenes.
+
+395
+00:23:01,085 --> 00:23:04,483
+Puedes dejar la detección
+automática o indicar si traes
+
+396
+00:23:04,508 --> 00:23:07,532
+una factura, un resumen
+mensual u otro documento.
+
+397
+00:23:07,645 --> 00:23:10,852
+Elige esta última opción
+para documentación auxiliar.
+
+398
+00:23:10,925 --> 00:23:13,972
+Cada archivo puede ocupar
+hasta quince megabytes.
+
+399
+00:23:15,057 --> 00:23:20,364
+Selecciona Facturación agrupada y arrastra
+los archivos, o pulsa para elegirlos.
+
+400
+00:23:20,477 --> 00:23:24,244
+Si dejas el periodo en blanco,
+el sistema intenta deducirlo.
+
+401
+00:23:24,277 --> 00:23:26,044
+Aquí indicamos marzo.
+
+402
+00:23:26,237 --> 00:23:31,249
+Al procesar, confirma el mes solo si
+sirve para todos los resúmenes del lote.
+
+403
+00:23:31,250 --> 00:23:34,324
+Cada factura individual
+utiliza su propia fecha.
+
+404
+00:23:35,390 --> 00:23:38,217
+Pulsa Procesar documentos una sola vez.
+
+405
+00:23:38,330 --> 00:23:40,697
+La lectura de los escaneos puede tardar.
+
+406
+00:23:40,810 --> 00:23:45,049
+Hemos incluido tres archivos de ejemplo
+para ver los tres resultados.
+
+407
+00:23:45,050 --> 00:23:48,649
+Uno leído, uno duplicado
+y otro para revisar.
+
+408
+00:23:48,650 --> 00:23:50,315
+Si se interrumpe el proceso,
+
+409
+00:23:50,340 --> 00:23:53,937
+actualiza primero y comprueba
+cuáles llegaron a registrarse.
+
+410
+00:23:55,015 --> 00:23:58,954
+En Documentos recibidos,
+revisa el estado y el mensaje.
+
+411
+00:23:58,955 --> 00:24:03,482
+Un resumen incompleto queda pendiente
+y se conserva el último válido.
+
+412
+00:24:03,515 --> 00:24:08,114
+Comprueba referencias, fechas,
+importes y suma de las filas.
+
+413
+00:24:08,115 --> 00:24:12,634
+Si el original carece de total, contrasta
+también el número de movimientos.
+
+414
+00:24:12,635 --> 00:24:15,322
+Pide una copia corregida
+si falta información.
+
+415
+00:24:16,390 --> 00:24:18,689
+Pulsa Abrir para recuperar el documento.
+
+416
+00:24:18,690 --> 00:24:22,897
+Si falla, anota su nombre
+y periodo y comunícalo a soporte.
+
+417
+00:24:23,010 --> 00:24:24,697
+Conserva la referencia.
+
+418
+00:24:24,930 --> 00:24:27,645
+Eliminar puede borrar
+las líneas del resumen
+
+419
+00:24:27,670 --> 00:24:31,257
+o una factura creada desde ese
+archivo y sus asociaciones.
+
+420
+00:24:31,490 --> 00:24:35,977
+Cambiar el nombre de una copia idéntica
+tampoco evita el control de duplicados.
+
+421
+00:24:37,057 --> 00:24:40,924
+En Movimientos declarados por
+la agencia, localiza el mes.
+
+422
+00:24:41,037 --> 00:24:45,444
+Comprueba fecha, referencia,
+tipo, centro e importe.
+
+423
+00:24:45,597 --> 00:24:49,356
+Vemos un cargo de trescientos
+euros y un abono de ochenta.
+
+424
+00:24:49,357 --> 00:24:52,103
+El neto es de doscientos veinte euros.
+
+425
+00:24:52,104 --> 00:24:56,564
+Todavía debemos justificar a qué
+expedientes corresponde cada movimiento.
+
+426
+00:24:57,640 --> 00:24:59,387
+Veamos la alternativa manual.
+
+427
+00:24:59,780 --> 00:25:04,223
+Cuando solo dispongas de una factura
+nueva, copia su referencia exacta,
+
+428
+00:25:04,248 --> 00:25:08,187
+la fecha del movimiento, el importe
+total y el centro de coste.
+
+429
+00:25:08,580 --> 00:25:11,307
+Guarda la referencia y vincúlala después.
+
+430
+00:25:11,460 --> 00:25:12,958
+Si ya figura en el resumen,
+
+431
+00:25:12,983 --> 00:25:15,947
+puedes aprovechar sus datos
+sin volver a escribirlos.
+
+432
+00:25:17,015 --> 00:25:19,874
+En este supuesto, la referencia
+ya está registrada.
+
+433
+00:25:19,875 --> 00:25:22,122
+Al escribirla aparece un aviso.
+
+434
+00:25:22,142 --> 00:25:26,514
+Localiza la fila existente,
+ampliando las fechas si hace falta.
+
+435
+00:25:26,515 --> 00:25:31,202
+Utiliza Modificar para corregir
+o Asociar para vincular.
+
+436
+00:25:31,315 --> 00:25:33,337
+Aunque falle la comprobación previa,
+
+437
+00:25:33,362 --> 00:25:36,522
+el servidor vuelve a verificar
+la referencia al guardar.
+
+438
+00:25:37,678 --> 00:25:41,225
+En Facturación tienes
+una factura que cubre dos viajes.
+
+439
+00:25:41,338 --> 00:25:43,105
+¿La darías de alta dos veces?
+
+440
+00:25:45,618 --> 00:25:48,825
+Usa una sola referencia
+para los dos expedientes.
+
+441
+00:25:48,978 --> 00:25:51,265
+Busca primero si ya está registrada.
+
+442
+00:25:51,378 --> 00:25:53,265
+Si aparece, selecciónala.
+
+443
+00:25:53,378 --> 00:25:57,865
+Si figura únicamente en el resumen
+de la agencia, utiliza esa línea.
+
+444
+00:25:58,018 --> 00:26:02,185
+Solo si no está en ninguno de los
+dos sitios, regístrala como nueva.
+
+445
+00:26:03,265 --> 00:26:06,376
+Distingue los movimientos
+de agencia sin expediente
+
+446
+00:26:06,401 --> 00:26:08,652
+y los viajes autorizados sin factura.
+
+447
+00:26:08,845 --> 00:26:11,892
+Ambos recuentos pueden
+referirse al mismo caso.
+
+448
+00:26:12,285 --> 00:26:14,092
+Despliega los pendientes.
+
+449
+00:26:14,285 --> 00:26:17,937
+Revisa antes las fechas pasadas,
+recordando que una fecha ya
+
+450
+00:26:17,962 --> 00:26:21,492
+vencida por sí sola no acredita
+que se realizara el viaje.
+
+451
+00:26:22,637 --> 00:26:27,104
+En VIA pendientes, pulsa Asociar
+factura en la fila de Lucía.
+
+452
+00:26:27,257 --> 00:26:29,660
+Si la referencia ya está registrada,
+
+453
+00:26:29,685 --> 00:26:33,504
+elígela en el primer selector
+y pulsa Revisar asociación.
+
+454
+00:26:33,657 --> 00:26:36,344
+Solo aparecen las referencias
+de la vista actual.
+
+455
+00:26:36,457 --> 00:26:39,424
+Amplía las fechas si
+la factura llegó en otro mes.
+
+456
+00:26:40,515 --> 00:26:43,102
+El expediente de partida ya está marcado.
+
+457
+00:26:43,215 --> 00:26:46,542
+Nuestra factura agrupa los
+billetes de Lucía y Ana.
+
+458
+00:26:46,655 --> 00:26:51,022
+Tras comprobar el documento, marca
+también el de Ana y guarda la asociación.
+
+459
+00:26:51,135 --> 00:26:53,822
+Conserva los vínculos
+previos que correspondan.
+
+460
+00:26:53,935 --> 00:26:56,954
+También puedes iniciar
+este proceso desde Asociar,
+
+461
+00:26:56,979 --> 00:26:58,902
+en la propia fila de la factura.
+
+462
+00:27:00,053 --> 00:27:02,360
+Ahora mira un caso distinto.
+
+463
+00:27:02,380 --> 00:27:06,280
+Falta otra referencia, tanto
+en el registro como en el resumen.
+
+464
+00:27:06,353 --> 00:27:10,120
+Completa número, fecha,
+importe y centro de coste.
+
+465
+00:27:10,673 --> 00:27:15,072
+Registrar y asociar crea la factura
+y la vincula al viaje elegido.
+
+466
+00:27:15,073 --> 00:27:18,600
+Si ya la has asociado en el paso
+anterior, omite esta opción.
+
+467
+00:27:19,762 --> 00:27:22,669
+Veamos la tercera alternativa
+desde el principio.
+
+468
+00:27:22,862 --> 00:27:26,158
+Imagina que los trescientos
+euros del Consejo Estatal
+
+469
+00:27:26,183 --> 00:27:28,789
+aparecen únicamente en el resumen mensual.
+
+470
+00:27:28,942 --> 00:27:33,829
+Elegimos el cargo en el selector central
+y pulsamos Asociar desde resumen.
+
+471
+00:27:33,982 --> 00:27:37,135
+También puedes empezar desde
+Movimientos declarados por
+
+472
+00:27:37,160 --> 00:27:38,869
+la agencia en la propia línea.
+
+473
+00:27:39,932 --> 00:27:43,959
+El resumen identifica el movimiento,
+pero no a sus viajeros.
+
+474
+00:27:44,072 --> 00:27:46,919
+Contrasta los billetes
+y la factura individual.
+
+475
+00:27:47,032 --> 00:27:50,839
+Busca por código de expediente,
+nombre o centro de coste.
+
+476
+00:27:50,952 --> 00:27:52,439
+Aquí buscamos a Ana.
+
+477
+00:27:52,552 --> 00:27:56,719
+Fíjate en que Lucía permanece
+seleccionada mientras filtramos la lista.
+
+478
+00:27:57,807 --> 00:27:59,194
+Marca también a Ana.
+
+479
+00:27:59,307 --> 00:28:02,079
+Comprueba los dos códigos en Nuevos VIA.
+
+480
+00:28:02,080 --> 00:28:03,555
+Puedes añadir hasta cien
+
+481
+00:28:03,580 --> 00:28:06,994
+expedientes autorizados por
+operación desde el resumen.
+
+482
+00:28:07,027 --> 00:28:11,546
+Confirma la comprobación documental
+y pulsa Registrar y asociar.
+
+483
+00:28:11,547 --> 00:28:14,514
+Si cambias la selección,
+tendrás que confirmar de nuevo.
+
+484
+00:28:15,598 --> 00:28:18,105
+La línea muestra los dos expedientes.
+
+485
+00:28:18,218 --> 00:28:21,185
+Si faltase otro, utiliza Añadir VIA.
+
+486
+00:28:21,578 --> 00:28:24,785
+Los ya asociados aparecen
+bloqueados en ese diálogo.
+
+487
+00:28:25,098 --> 00:28:28,468
+Si la referencia existente
+tiene otro importe, fecha,
+
+488
+00:28:28,493 --> 00:28:33,145
+periodo o centro incompatible, revisa
+la discrepancia antes de continuar.
+
+489
+00:28:33,258 --> 00:28:34,945
+Evita repetir el alta.
+
+490
+00:28:36,095 --> 00:28:39,282
+En Referencias y gastos
+VIA, localiza la factura.
+
+491
+00:28:39,595 --> 00:28:44,122
+El cálculo automático asigna los servicios
+identificados y reparte el resto.
+
+492
+00:28:44,235 --> 00:28:47,202
+Aquí estima ciento cincuenta
+euros por expediente.
+
+493
+00:28:47,435 --> 00:28:52,242
+Los billetes indican importes distintos,
+así que vamos a pulsar Repartir.
+
+494
+00:28:53,307 --> 00:28:56,094
+En Sin desglose puedes repartir el total.
+
+495
+00:28:56,247 --> 00:29:00,886
+Probamos ciento veinte euros y ciento
+setenta y nueve con noventa y nueve.
+
+496
+00:29:00,887 --> 00:29:04,454
+Queda un céntimo pendiente
+y el guardado está bloqueado.
+
+497
+00:29:04,567 --> 00:29:06,214
+Comprueba el justificante.
+
+498
+00:29:06,327 --> 00:29:08,494
+Un campo vacío equivale a cero.
+
+499
+00:29:08,807 --> 00:29:12,014
+Si repartes un abono,
+mantén el signo negativo.
+
+500
+00:29:13,098 --> 00:29:16,200
+Como conocemos los billetes,
+vaciamos los importes
+
+501
+00:29:16,225 --> 00:29:19,765
+anteriores y desplegamos
+el detalle por tipo de servicio.
+
+502
+00:29:19,958 --> 00:29:24,725
+En Tren asignamos ciento veinte
+a Lucía y ciento ochenta a Ana.
+
+503
+00:29:24,918 --> 00:29:27,043
+Cuando la factura ya trae servicios,
+
+504
+00:29:27,068 --> 00:29:30,685
+respeta sus importes y los
+vínculos que aparezcan bloqueados.
+
+505
+00:29:31,765 --> 00:29:33,912
+Baja hasta Totales por VIA.
+
+506
+00:29:34,065 --> 00:29:39,104
+Revisa cada persona, el total de
+trescientos euros y la diferencia de cero.
+
+507
+00:29:39,105 --> 00:29:43,992
+Escribe el motivo con una referencia al
+justificante y pulsa Guardar reparto.
+
+508
+00:29:44,225 --> 00:29:48,472
+El cambio queda registrado en el historial
+y conserva el importe de la factura.
+
+509
+00:29:49,637 --> 00:29:51,624
+Comprueba los dos importes de tren.
+
+510
+00:29:51,777 --> 00:29:55,880
+Al expediente de Lucía se le
+imputan ciento veinte euros
+
+511
+00:29:55,905 --> 00:29:57,936
+y al de Ana, ciento ochenta.
+
+512
+00:29:57,937 --> 00:30:00,896
+El cargo sigue siendo
+de trescientos euros.
+
+513
+00:30:00,897 --> 00:30:02,656
+Este reparto está bien.
+
+514
+00:30:02,657 --> 00:30:04,104
+Lo conservamos.
+
+515
+00:30:04,497 --> 00:30:09,224
+Las dos pantallas siguientes explican
+qué hacer solo si detectas un error.
+
+516
+00:30:10,387 --> 00:30:14,534
+Supón que has asociado el viaje
+equivocado y hay un reparto manual.
+
+517
+00:30:14,687 --> 00:30:16,814
+Conserva el desglose justificado.
+
+518
+00:30:16,927 --> 00:30:20,172
+Abre Repartir, elige volver
+al cálculo automático
+
+519
+00:30:20,197 --> 00:30:22,774
+y explica el motivo antes de confirmar.
+
+520
+00:30:23,167 --> 00:30:24,899
+Una vez corregidos los vínculos,
+
+521
+00:30:24,924 --> 00:30:27,974
+tendrás que volver a aplicar
+el reparto que corresponda.
+
+522
+00:30:29,137 --> 00:30:33,204
+Si sobra un vínculo, pulsa
+Revisar en la fila de la factura.
+
+523
+00:30:33,597 --> 00:30:37,724
+Desmarca únicamente el expediente
+erróneo y confirma la retirada.
+
+524
+00:30:37,917 --> 00:30:42,044
+Si alguien modificó la factura,
+actualiza y vuelve a comprobarla.
+
+525
+00:30:42,237 --> 00:30:45,844
+En nuestro ejemplo, Lucía
+y Ana están bien asociadas.
+
+526
+00:30:45,917 --> 00:30:48,244
+Dejamos ambos vínculos intactos.
+
+527
+00:30:49,307 --> 00:30:51,294
+Veamos ahora el caso inverso.
+
+528
+00:30:51,687 --> 00:30:56,686
+Imagina que, además del tren, recibimos
+una factura de hotel para Lucía.
+
+529
+00:30:56,687 --> 00:31:00,654
+Su viaje ya tiene una factura, así
+que ha salido de los pendientes.
+
+530
+00:31:01,127 --> 00:31:04,778
+En el panel de autorizaciones,
+selecciona su expediente
+
+531
+00:31:04,803 --> 00:31:08,254
+y pulsa Ver facturas y abonos,
+justo bajo su nombre.
+
+532
+00:31:09,307 --> 00:31:12,166
+El botón te lleva
+directamente al desglose.
+
+533
+00:31:12,167 --> 00:31:14,686
+En la primera línea aparece el tren.
+
+534
+00:31:14,687 --> 00:31:17,726
+El documento completo
+suma trescientos euros,
+
+535
+00:31:17,751 --> 00:31:20,646
+pero solo ciento veinte
+se imputan a Lucía.
+
+536
+00:31:20,647 --> 00:31:25,534
+Para añadir el hotel sin sustituir
+el tren, pulsa Asociar otra factura.
+
+537
+00:31:26,598 --> 00:31:30,825
+Comprueba el código del expediente,
+la persona y el centro de coste.
+
+538
+00:31:31,138 --> 00:31:35,145
+Basta con escribir parte del número
+para buscar en todos los periodos.
+
+539
+00:31:35,298 --> 00:31:37,945
+No importa que la factura
+del hotel llegue otro mes.
+
+540
+00:31:38,018 --> 00:31:41,425
+La del tren ya está vinculada
+y no se ofrece de nuevo.
+
+541
+00:31:41,618 --> 00:31:45,465
+Si el hotel figura en el resumen
+de agencia, puedes elegir su línea.
+
+542
+00:31:46,557 --> 00:31:50,824
+Si todavía no encuentras la factura,
+comprueba la referencia original.
+
+543
+00:31:51,017 --> 00:31:55,064
+Solo si es nueva, elige
+Registrar una nueva factura.
+
+544
+00:31:55,257 --> 00:31:58,784
+Introduce el número, la fecha
+y el importe del documento.
+
+545
+00:31:59,177 --> 00:32:02,224
+Si dejas pendiente el importe,
+la ficha te lo indicará.
+
+546
+00:32:02,617 --> 00:32:03,824
+En nuestro ejemplo,
+
+547
+00:32:03,849 --> 00:32:07,584
+el hotel ya se registró, así
+que pulsamos Volver a buscar.
+
+548
+00:32:08,640 --> 00:32:13,307
+Escribe las últimas cifras y pulsa
+la fila del hotel por setenta euros.
+
+549
+00:32:13,500 --> 00:32:16,707
+Si ya tiene otros viajes,
+sus vínculos se conservan.
+
+550
+00:32:17,020 --> 00:32:20,788
+Cuando exista un reparto manual
+protegido, tendrás que revisarlo
+
+551
+00:32:20,813 --> 00:32:24,107
+en Facturación antes de añadir
+otro viaje a esa factura.
+
+552
+00:32:24,300 --> 00:32:26,410
+Tras contrastar el justificante,
+
+553
+00:32:26,435 --> 00:32:30,147
+marca la casilla de confirmación
+y pulsa Asociar al VIA.
+
+554
+00:32:31,303 --> 00:32:35,402
+El tren aporta ciento veinte
+euros y el hotel, setenta.
+
+555
+00:32:35,403 --> 00:32:39,522
+El total imputado al VIA de Lucía
+es de ciento noventa euros.
+
+556
+00:32:39,523 --> 00:32:41,162
+Los abonos restan.
+
+557
+00:32:41,163 --> 00:32:44,482
+Si ves Subtotal conocido, faltan importes.
+
+558
+00:32:44,483 --> 00:32:48,642
+Si ves Total provisional, revisa
+el reparto en Facturación.
+
+559
+00:32:48,643 --> 00:32:50,970
+Ahora dejamos este ejemplo del hotel.
+
+560
+00:32:52,137 --> 00:32:55,124
+Retomamos solo los trenes de Lucía y Ana.
+
+561
+00:32:55,317 --> 00:32:57,601
+Una factura de trescientos euros,
+
+562
+00:32:57,626 --> 00:33:00,636
+repartida en ciento
+veinte y ciento ochenta.
+
+563
+00:33:00,637 --> 00:33:04,204
+La agencia devuelve ochenta
+euros por el billete de Lucía.
+
+564
+00:33:04,357 --> 00:33:08,204
+Con el abono, su gasto baja
+de ciento veinte a cuarenta.
+
+565
+00:33:08,277 --> 00:33:10,924
+Ana mantiene sus ciento ochenta euros.
+
+566
+00:33:10,957 --> 00:33:14,036
+Entre los dos viajes
+suman doscientos veinte.
+
+567
+00:33:14,037 --> 00:33:17,644
+Vamos a comprobar cómo se llega
+a esa cifra en Facturación.
+
+568
+00:33:18,723 --> 00:33:19,750
+Volvamos a marzo.
+
+569
+00:33:20,143 --> 00:33:24,990
+La agencia reclama doscientos veinte
+euros y tenemos trescientos vinculados.
+
+570
+00:33:25,103 --> 00:33:27,582
+La diferencia es de menos ochenta.
+
+571
+00:33:27,583 --> 00:33:30,030
+Lee el diagnóstico bajo los indicadores.
+
+572
+00:33:30,143 --> 00:33:34,350
+Aquí explica que hay un abono cuyo
+origen todavía debemos identificar.
+
+573
+00:33:34,463 --> 00:33:37,270
+Comprueba el justificante
+antes de descontarlo.
+
+574
+00:33:38,348 --> 00:33:40,708
+El justificante confirma una devolución
+
+575
+00:33:40,733 --> 00:33:43,215
+de ochenta euros por el billete de Lucía.
+
+576
+00:33:43,368 --> 00:33:47,455
+Seleccionamos el abono en el resumen
+y lo vinculamos solo a su expediente.
+
+577
+00:33:47,688 --> 00:33:49,575
+Conservamos el cargo original.
+
+578
+00:33:49,688 --> 00:33:53,330
+Si lo registras manualmente,
+utiliza la referencia del abono
+
+579
+00:33:53,355 --> 00:33:55,775
+y escribe el importe con signo negativo.
+
+580
+00:33:56,928 --> 00:34:00,736
+En Facturación, trescientos
+euros de cargo menos ochenta
+
+581
+00:34:00,761 --> 00:34:02,987
+de abono dejan doscientos veinte.
+
+582
+00:34:02,988 --> 00:34:06,115
+Comprueba también la anulación
+en el expediente de Lucía.
+
+583
+00:34:06,268 --> 00:34:10,347
+Asociar el abono no actualiza
+por sí solo el dinero recibido.
+
+584
+00:34:10,348 --> 00:34:13,315
+Verifica el cobro antes
+de anotarlo en la anulación.
+
+585
+00:34:14,390 --> 00:34:16,057
+Observa otro supuesto.
+
+586
+00:34:16,210 --> 00:34:19,672
+Los importes coinciden, pero
+el centro de coste registrado
+
+587
+00:34:19,697 --> 00:34:22,137
+es distinto del declarado por la agencia.
+
+588
+00:34:22,690 --> 00:34:26,120
+Lee las incidencias,
+contrasta la referencia,
+
+589
+00:34:26,145 --> 00:34:28,577
+la fecha, el importe y el signo.
+
+590
+00:34:28,770 --> 00:34:32,617
+Si el error está en el resumen,
+pide la rectificación a la agencia.
+
+591
+00:34:33,682 --> 00:34:37,189
+Cuando el error está en nuestro
+registro, pulsa el lápiz.
+
+592
+00:34:37,342 --> 00:34:41,669
+Corregimos el centro con el justificante
+delante y explicamos el motivo.
+
+593
+00:34:41,902 --> 00:34:46,084
+Si modificas el importe, ajusta los
+servicios para que sumen el total,
+
+594
+00:34:46,109 --> 00:34:49,029
+o déjalos todos vacíos si
+desconoces el desglose.
+
+595
+00:34:49,422 --> 00:34:52,149
+Guarda los cambios
+y comprueba el resultado.
+
+596
+00:34:53,223 --> 00:34:57,850
+La papelera de la factura exige escribir
+la referencia y explicar el motivo.
+
+597
+00:34:58,243 --> 00:35:02,474
+Elimina el registro económico y sus
+vínculos, conserva los expedientes
+
+598
+00:35:02,499 --> 00:35:06,730
+y el documento, y protege la referencia
+frente a nuevas importaciones.
+
+599
+00:35:06,883 --> 00:35:09,850
+La factura emitida por
+la agencia sigue existiendo.
+
+600
+00:35:10,243 --> 00:35:12,890
+En este ejemplo pulsamos Cancelar.
+
+601
+00:35:13,973 --> 00:35:16,640
+Pulsa Actualizar y comprueba las fechas.
+
+602
+00:35:16,753 --> 00:35:22,000
+Aquí vemos dos movimientos conciliados,
+ninguna incidencia y diferencia cero.
+
+603
+00:35:22,193 --> 00:35:24,039
+Revisa además los movimientos sin
+
+604
+00:35:24,064 --> 00:35:26,760
+expediente y los viajes
+autorizados sin factura.
+
+605
+00:35:27,073 --> 00:35:29,865
+Si queda algo pendiente,
+investiga si corresponde
+
+606
+00:35:29,890 --> 00:35:32,280
+a otro periodo o si falta el justificante.
+
+607
+00:35:33,348 --> 00:35:35,415
+Ya hemos revisado la facturación.
+
+608
+00:35:35,568 --> 00:35:38,415
+Vamos a comprobar el gasto
+desde otra perspectiva.
+
+609
+00:35:38,528 --> 00:35:43,295
+Abre el menú de Administración y Finanzas
+y selecciona Dashboard financiero.
+
+610
+00:35:43,408 --> 00:35:46,927
+Recuerda que aquí se analizan
+las solicitudes autorizadas.
+
+611
+00:35:46,928 --> 00:35:51,495
+Para investigar una factura concreta
+puedes volver directamente a Facturación.
+
+612
+00:35:52,557 --> 00:35:55,944
+Imagina un viaje que comienza
+el veintiocho de febrero.
+
+613
+00:35:56,057 --> 00:36:00,296
+La agencia emite en marzo
+la factura de noventa y cinco euros.
+
+614
+00:36:00,297 --> 00:36:03,536
+Al filtrar las facturas
+de marzo encuentras el cargo.
+
+615
+00:36:03,537 --> 00:36:06,075
+En el panel financiero,
+esos noventa y cinco
+
+616
+00:36:06,100 --> 00:36:09,104
+euros pertenecen a febrero,
+por el inicio del viaje.
+
+617
+00:36:10,182 --> 00:36:12,569
+Fija la fecha inicial y la final.
+
+618
+00:36:12,722 --> 00:36:14,809
+Vamos a analizar marzo completo.
+
+619
+00:36:15,202 --> 00:36:17,409
+Cuenta la primera salida del viaje.
+
+620
+00:36:17,522 --> 00:36:21,249
+En una reserva externa de solo
+hotel, se toma la entrada.
+
+621
+00:36:21,442 --> 00:36:24,495
+Si un viaje empieza
+en febrero y termina en marzo,
+
+622
+00:36:24,520 --> 00:36:26,649
+amplía el intervalo para incluirlo.
+
+623
+00:36:27,723 --> 00:36:32,830
+Puedes combinar subsector, centro
+de coste, territorio y sección sindical.
+
+624
+00:36:32,983 --> 00:36:37,150
+Si eliges un subsector, comprueba
+qué secciones quedan disponibles.
+
+625
+00:36:37,303 --> 00:36:41,150
+El territorio de imputación procede
+de la organización del expediente.
+
+626
+00:36:41,383 --> 00:36:45,710
+Que todos se desplacen a Madrid no
+significa que el gasto se impute a Madrid.
+
+627
+00:36:46,765 --> 00:36:49,094
+En este ejemplo tenemos seiscientos
+
+628
+00:36:49,119 --> 00:36:52,592
+euros de gasto entre cuatro
+solicitudes autorizadas.
+
+629
+00:36:52,745 --> 00:36:56,192
+El coste medio es de ciento
+cincuenta euros por solicitud.
+
+630
+00:36:56,825 --> 00:37:01,312
+Un viaje múltiple puede reunir a varias
+personas en un solo expediente.
+
+631
+00:37:01,465 --> 00:37:05,152
+Para interpretar la media
+fíjate en qué estás contando.
+
+632
+00:37:06,223 --> 00:37:09,482
+La variación es positiva,
+del veinte por ciento.
+
+633
+00:37:09,483 --> 00:37:11,820
+Comparamos los seiscientos euros de este
+
+634
+00:37:11,845 --> 00:37:15,202
+marzo con quinientos del mismo
+intervalo del año anterior.
+
+635
+00:37:15,203 --> 00:37:16,516
+Si aparece una raya,
+
+636
+00:37:16,541 --> 00:37:20,730
+revisa ambas fechas y si existe
+gasto suficiente para comparar.
+
+637
+00:37:20,843 --> 00:37:24,530
+Una raya no equivale a una
+variación del cero por ciento.
+
+638
+00:37:25,678 --> 00:37:28,194
+En este ejemplo, Finanzas ha registrado
+
+639
+00:37:28,219 --> 00:37:30,857
+además la anulación del billete de Lucía.
+
+640
+00:37:30,858 --> 00:37:33,897
+De ciento veinte euros
+se recuperaron ochenta.
+
+641
+00:37:33,898 --> 00:37:36,497
+La pérdida confirmada es de cuarenta.
+
+642
+00:37:36,498 --> 00:37:39,185
+El gasto facturado ya incluye el abono.
+
+643
+00:37:39,258 --> 00:37:41,897
+No vuelvas a descontar los ochenta euros.
+
+644
+00:37:41,898 --> 00:37:46,065
+Si solo se hubiera acordado la devolución,
+aparecería pendiente de cobro.
+
+645
+00:37:47,140 --> 00:37:50,967
+Para ver la evolución hemos
+incluido todo el primer trimestre.
+
+646
+00:37:51,120 --> 00:37:55,767
+La serie de gasto seleccionado permite
+localizar los meses con mayor importe.
+
+647
+00:37:55,920 --> 00:37:58,727
+Compárala con el mismo
+periodo del año anterior.
+
+648
+00:37:58,880 --> 00:38:01,360
+Si algo destaca, vuelve a acotar ese mes
+
+649
+00:38:01,385 --> 00:38:03,927
+y revisa los expedientes que lo explican.
+
+650
+00:38:05,015 --> 00:38:06,122
+Volvemos a marzo.
+
+651
+00:38:06,515 --> 00:38:10,514
+El primer gráfico agrupa los
+gastos según el tipo de servicio.
+
+652
+00:38:10,515 --> 00:38:12,602
+El segundo detalla el transporte.
+
+653
+00:38:12,995 --> 00:38:16,449
+Si la suma de las categorías
+es inferior al gasto total,
+
+654
+00:38:16,474 --> 00:38:18,562
+lee la nota de criterio económico.
+
+655
+00:38:18,675 --> 00:38:22,042
+Puede haber servicios sin
+importe individual identificable.
+
+656
+00:38:23,098 --> 00:38:26,770
+Por territorio vemos doscientos
+cincuenta euros en Galicia,
+
+657
+00:38:26,795 --> 00:38:30,405
+doscientos veinte en Andalucía
+y ciento treinta en Madrid.
+
+658
+00:38:30,518 --> 00:38:32,957
+En conjunto suman seiscientos.
+
+659
+00:38:32,958 --> 00:38:36,885
+El desglose por centro de coste
+vuelve a distribuir ese mismo total.
+
+660
+00:38:36,998 --> 00:38:40,125
+Si sumas ambos gráficos,
+duplicarás el gasto.
+
+661
+00:38:41,182 --> 00:38:42,929
+Selecciona Andalucía.
+
+662
+00:38:43,402 --> 00:38:46,449
+Ahora el ámbito indica
+qué filtro está activo.
+
+663
+00:38:46,602 --> 00:38:51,029
+La factura compartida de trescientos
+euros, menos el abono de ochenta,
+
+664
+00:38:51,054 --> 00:38:54,209
+deja doscientos veinte
+euros para dos solicitudes.
+
+665
+00:38:54,362 --> 00:38:56,801
+La media baja a ciento diez.
+
+666
+00:38:56,802 --> 00:39:00,689
+Pulsa la cruz del filtro cuando
+quieras quitar solo esa restricción.
+
+667
+00:39:01,765 --> 00:39:06,792
+Para guardar el detalle de Andalucía,
+conserva el filtro y pulsa Actualizar.
+
+668
+00:39:06,945 --> 00:39:10,752
+Cuando termine la consulta,
+elige Exportar Excel.
+
+669
+00:39:10,945 --> 00:39:14,632
+Si limpias los filtros antes,
+el contenido de la hoja cambiará.
+
+670
+00:39:14,785 --> 00:39:19,112
+Utiliza Limpiar filtros cuando
+quieras empezar un análisis distinto.
+
+671
+00:39:20,182 --> 00:39:24,649
+Abre la hoja y revisa la fecha del viaje
+y las columnas de organización.
+
+672
+00:39:24,802 --> 00:39:28,321
+La última columna contiene
+el gasto imputado en euros.
+
+673
+00:39:28,322 --> 00:39:31,321
+Aquí aparecen cuarenta y ciento ochenta.
+
+674
+00:39:31,322 --> 00:39:34,089
+Suman doscientos veinte,
+igual que en pantalla.
+
+675
+00:39:34,482 --> 00:39:38,169
+Comparte el archivo únicamente
+con las personas autorizadas.
+
+676
+00:39:39,223 --> 00:39:43,250
+Al terminar la revisión, comprueba
+el indicador del servicio de correo.
+
+677
+00:39:43,363 --> 00:39:47,090
+Si señala una incidencia
+general, evita repetir envíos.
+
+678
+00:39:47,203 --> 00:39:50,726
+Pulsa Copiar datos para soporte,
+revisa el contenido
+
+679
+00:39:50,751 --> 00:39:54,410
+y trasládalo al servicio
+técnico por el canal interno.
+
+680
+00:39:54,803 --> 00:39:57,415
+Un indicador correcto
+tampoco demuestra que
+
+681
+00:39:57,440 --> 00:39:59,930
+un destinatario haya recibido su mensaje.
+
+682
+00:40:01,015 --> 00:40:02,762
+Lee qué operación falló.
+
+683
+00:40:03,155 --> 00:40:05,248
+Aquí falta la confirmación del envío
+
+684
+00:40:05,273 --> 00:40:08,602
+a la agencia y el expediente
+conserva su estado anterior.
+
+685
+00:40:08,755 --> 00:40:12,922
+Contrasta el historial y el correo
+enviado antes de usar Reintentar.
+
+686
+00:40:13,075 --> 00:40:16,059
+Si existe la posibilidad
+de duplicar una reserva,
+
+687
+00:40:16,084 --> 00:40:17,962
+consúltalo primero con soporte.
+
+688
+00:40:19,015 --> 00:40:23,682
+En este otro caso, la decisión se
+guardó y lo que falló fue un aviso.
+
+689
+00:40:23,795 --> 00:40:25,722
+Evita repetir la decisión.
+
+690
+00:40:25,875 --> 00:40:28,799
+Si necesitas esperar a que
+soporte lo compruebe,
+
+691
+00:40:28,824 --> 00:40:32,354
+puedes pausar la incidencia
+técnica y retomarla más tarde.
+
+692
+00:40:32,355 --> 00:40:35,482
+Pausar conserva el asunto
+pendiente de resolución.
+
+693
+00:40:36,557 --> 00:40:40,344
+Pulsa Reabrir para seguir
+trabajando en la incidencia pausada.
+
+694
+00:40:40,537 --> 00:40:43,624
+Tras un reintento correcto
+revisa el resultado.
+
+695
+00:40:43,817 --> 00:40:46,889
+Reserva el cierre manual
+para cuando se haya resuelto
+
+696
+00:40:46,914 --> 00:40:50,176
+por otra vía o soporte confirme
+que ya no hay que actuar.
+
+697
+00:40:50,177 --> 00:40:51,824
+El historial se conserva.
+
+698
+00:40:52,970 --> 00:40:55,717
+Lucía llama porque su billete no aparece.
+
+699
+00:40:55,830 --> 00:40:57,677
+El expediente está autorizado.
+
+700
+00:40:57,990 --> 00:41:00,237
+¿Pulsarías otra vez Enviar a agencia?
+
+701
+00:41:02,750 --> 00:41:06,757
+Busca el mismo expediente
+y comprueba Documentos por viajero.
+
+702
+00:41:06,910 --> 00:41:10,109
+Revisa la dirección de Lucía
+y el estado del envío.
+
+703
+00:41:10,110 --> 00:41:11,960
+Si el resultado no está claro,
+
+704
+00:41:11,985 --> 00:41:15,397
+contrasta los enviados en Gmail
+y consulta con soporte.
+
+705
+00:41:15,550 --> 00:41:18,437
+Repetir el encargo podría
+duplicar la reserva.
+
+706
+00:41:19,515 --> 00:41:21,342
+¿Hay un precio pendiente de aclarar?
+
+707
+00:41:21,655 --> 00:41:23,462
+Mantén la revisión abierta.
+
+708
+00:41:23,655 --> 00:41:26,022
+¿Una persona no ha recibido su billete?
+
+709
+00:41:26,135 --> 00:41:29,702
+Comprueba su entrega individual
+y evita reenviar al grupo.
+
+710
+00:41:29,895 --> 00:41:31,582
+¿Difieren las cifras del mes?
+
+711
+00:41:31,895 --> 00:41:37,102
+Revisa fechas, asociaciones, reparto
+y abonos antes de corregir importes.
+
+712
+00:41:38,182 --> 00:41:42,529
+Al terminar, guarda los informes
+en la ubicación de trabajo autorizada.
+
+713
+00:41:42,722 --> 00:41:46,454
+Cierra las ventanas con
+documentos, revisa que no quedan
+
+714
+00:41:46,479 --> 00:41:50,009
+datos personales a la vista
+y pulsa Salir en el menú.
+
+715
+00:41:50,042 --> 00:41:54,009
+Esta precaución es especialmente
+importante si compartes el equipo.
+
+716
+00:41:55,098 --> 00:41:57,525
+Quédate con estas tres comprobaciones.
+
+717
+00:41:57,638 --> 00:42:00,965
+Cada decisión debe corresponder
+al expediente correcto.
+
+718
+00:42:01,078 --> 00:42:04,125
+Cada documento debe llegar
+a la persona adecuada.
+
+719
+00:42:04,198 --> 00:42:08,233
+Y cada importe debe poder
+explicarse a partir de sus facturas,
+
+720
+00:42:08,258 --> 00:42:09,805
+sus abonos y su reparto.
+
+721
+00:42:09,958 --> 00:42:11,405
+Gracias por tu atención.
